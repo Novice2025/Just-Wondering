@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Just Wondering - Um Guia Completo</title>
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Define the custom colors in Tailwind config for easy use */
+        :root {
+            --dark-background: #141414;
+            --yellow-primary: #ffc700;
+            --red-accent: #E50914;
+            --green-accent: #22c55e;
+            --blue-accent: #3b82f6; 
+            --purple-accent: #8b5cf6;
+            --orange-accent: #f97316;
+            --teal-accent: #14b8a6;
+        }
+        
+        /* Custom glow effect for the header on hover */
+        .title-glow-hover:hover {
+            text-shadow: 0 0 5px var(--yellow-primary), 0 0 10px var(--yellow-primary), 0 0 15px var(--yellow-primary);
+            transition: text-shadow 0.3s ease-in-out;
+        }
+
+        /* Vertical bar for content blocks */
+        .content-block-orange::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 5px;
+            background-color: var(--orange-accent);
+            border-radius: 4px 0 0 4px;
+        }
+
+        .content-block-teal::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 5px;
+            background-color: var(--teal-accent);
+            border-radius: 4px 0 0 4px;
+        }
+
+        .content-block-purple::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 5px;
+            background-color: var(--purple-accent);
+            border-radius: 4px 0 0 4px;
+        }
+
+        .content-block-green::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 5px;
+            background-color: var(--green-accent);
+            border-radius: 4px 0 0 4px;
+        }
+        
+        .content-block-blue::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 5px;
+            background-color: var(--blue-accent);
+            border-radius: 4px 0 0 4px;
+        }
+
+        /* Hover effects for content blocks */
+        .content-block-hover:hover {
+            box-shadow: 0 0 15px var(--yellow-primary);
+            transition: box-shadow 0.3s ease-in-out;
+        }
+
+        /* Pulsing animation keyframes */
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            50% {
+                transform: scale(1.05);
+                opacity: 0.8;
+            }
+        }
+        
+        /* Animated class for pulsing effect */
+        .pulse-text {
+            animation: pulse 1.5s infinite;
+        }
+    </style>
+</head>
+<body class="bg-[#141414] text-white font-sans p-8">
+
+    <!-- Header Section -->
+    <header class="text-center mb-16">
+        <h1 class="text-5xl font-bold text-[#ffc700] title-glow-hover pulse-text mb-2 md:text-6xl">Just Wondering</h1>
+        <h2 class="text-xl text-white opacity-70 md:text-2xl">A Practical Guide to the Expression</h2>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-4xl mx-auto space-y-8">
+
+        <!-- Introductory Section -->
+        <section class="p-6 rounded-xl border-2 border-[#f97316] bg-white bg-opacity-5 relative content-block-orange content-block-hover">
+            <h3 class="text-2xl font-bold mb-4 text-white">O que significa? / What does it mean?</h3>
+            <p class="text-lg leading-relaxed text-gray-200 mb-4">
+                <span class="font-bold text-[#ffc700]">Em Português:</span> "Just wondering" é uma expressão comum em inglês, usada para introduzir uma pergunta de forma **educada, casual e não impositiva**.
+            </p>
+            <p class="text-lg leading-relaxed text-gray-200">
+                <span class="font-bold text-[#ffc700]">In English:</span> "Just wondering" is a common phrase in English, used to introduce a question in a **polite, casual, and non-demanding way**.
+            </p>
+        </section>
+        
+        <!-- Literal vs. Idiomatic Section -->
+        <section class="p-6 rounded-xl border-2 border-[#14b8a6] bg-white bg-opacity-5 relative content-block-teal content-block-hover">
+            <h3 class="text-2xl font-bold mb-4 text-white">Tradução Literal vs. Sentido Real / Literal vs. Real Meaning</h3>
+            <ul class="list-disc list-inside space-y-2 text-gray-200">
+                <li><span class="font-bold">Tradução Literal:</span> "Apenas me perguntando."</li>
+                <li><span class="font-bold">Sentido Real:</span> "Estava só pensando..." ou "Só por curiosidade..."</li>
+            </ul>
+            <p class="text-lg leading-relaxed text-gray-200 mt-4">
+                <span class="font-bold text-[#ffc700]">Em Português:</span> O objetivo é suavizar uma pergunta que poderia parecer direta ou intrometida, mostrando que a sua intenção é apenas curiosidade e não uma cobrança.
+            </p>
+            <p class="text-lg leading-relaxed text-gray-200 mt-4">
+                <span class="font-bold text-[#ffc700]">In English:</span> The goal is to soften a question that might sound direct or intrusive, showing that your intention is just curiosity and not a demand for information.
+            </p>
+        </section>
+
+        <!-- Como Usar na Prática Section -->
+        <section class="p-6 rounded-xl border-2 border-[#8b5cf6] bg-white bg-opacity-5 relative content-block-purple content-block-hover">
+            <h3 class="text-2xl font-bold mb-4 text-white">Como Usar na Prática / How to Use in Practice</h3>
+            <p class="text-lg leading-relaxed text-gray-200 mb-4">
+                <span class="font-bold text-[#ffc700]">Em Português:</span> Use a expressão em e-mails ou mensagens para introduzir uma pergunta de forma educada.
+            </p>
+            <p class="text-lg leading-relaxed text-gray-200 mb-4">
+                <span class="font-bold text-[#ffc700]">In English:</span> Use the expression in emails or messages to introduce a question politely.
+            </p>
+            <div class="space-y-6">
+                <!-- Example 1 -->
+                <div>
+                    <h4 class="text-xl font-bold mb-2 text-[#ffc700]">Cenário 1: Fazendo uma Pergunta Suave / Scenario 1: Asking a Gentle Question</h4>
+                    <p class="text-lg leading-relaxed text-gray-200 mb-2">
+                        <span class="font-bold text-[#ffc700]">Em Português:</span> "Olá, **estava só pensando**, você já teve a chance de revisar o documento?"
+                    </p>
+                    <p class="text-lg leading-relaxed text-gray-200">
+                        <span class="font-bold text-[#ffc700]">In English:</span> "Hi, **just wondering**, have you had a chance to review the document yet?"
+                    </p>
+                </div>
+                <!-- Example 2 -->
+                <div>
+                    <h4 class="text-xl font-bold mb-2 text-[#ffc700]">Cenário 2: Expressando Curiosidade / Scenario 2: Expressing Curiosity</h4>
+                    <p class="text-lg leading-relaxed text-gray-200 mb-2">
+                        <span class="font-bold text-[#ffc700]">Em Português:</span> "**Estava só pensando**, por que você escolheu essa abordagem para o projeto?"
+                    </p>
+                    <p class="text-lg leading-relaxed text-gray-200">
+                        <span class="font-bold text-[#ffc700]">In English:</span> "**Just wondering**, why did you choose that approach for the project?"
+                    </p>
+                </div>
+                <!-- Example 3 -->
+                <div>
+                    <h4 class="text-xl font-bold mb-2 text-[#ffc700]">Cenário 3: Sugerindo uma Ideia / Scenario 3: Suggesting an Idea</h4>
+                    <p class="text-lg leading-relaxed text-gray-200 mb-2">
+                        <span class="font-bold text-[#ffc700]">Em Português:</span> "**Estava só pensando**, e se a gente fizesse a reunião amanhã em vez de hoje?"
+                    </p>
+                    <p class="text-lg leading-relaxed text-gray-200">
+                        <span class="font-bold text-[#ffc700]">In English:</span> "**Just wondering**, what if we had the meeting tomorrow instead of today?"
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Equivalentes em Inglês Section -->
+        <section class="p-6 rounded-xl border-2 border-[#22c55e] bg-white bg-opacity-5 relative content-block-green content-block-hover">
+            <h3 class="text-2xl font-bold mb-4 text-white">Equivalentes Comuns / Common Equivalents</h3>
+            <p class="text-lg leading-relaxed text-gray-200 mb-4">
+                <span class="font-bold text-[#ffc700]">Em Português:</span> Outras formas comuns de usar a expressão.
+            </p>
+            <p class="text-lg leading-relaxed text-gray-200 mb-4">
+                <span class="font-bold text-[#ffc700]">In English:</span> Other common ways to use the expression.
+            </p>
+            <ul class="list-disc list-inside space-y-2 text-gray-200">
+                <li><span class="font-bold">I was just curious.</span> (Muito similar, focado na curiosidade).</li>
+                <li><span class="font-bold">I was just thinking...</span> (Para introduzir uma ideia ou pensamento).</li>
+                <li><span class="font-bold">Just out of curiosity...</span> (Um pouco mais formal, usado para fazer uma pergunta menos direta).</li>
+            </ul>
+        </section>
+        
+        <!-- Conclusion Section -->
+        <section class="p-6 rounded-xl border-2 border-[#3b82f6] bg-white bg-opacity-5 relative content-block-blue content-block-hover">
+            <h3 class="text-2xl font-bold mb-4 text-white">Conclusão / Conclusion</h3>
+            <p class="text-lg leading-relaxed text-gray-200">
+                <span class="font-bold text-[#ffc700]">Em Português:</span> "Just wondering" é uma ferramenta poderosa para a comunicação profissional, pois permite que você faça perguntas sem parecer que está cobrando ou sendo intrometido. É um excelente sinal de respeito pela agenda da outra pessoa.
+            </p>
+            <p class="text-lg leading-relaxed text-gray-200">
+                <span class="font-bold text-[#ffc700]">In English:</span> "Just wondering" is a powerful tool for professional communication, as it allows you to ask questions without seeming demanding or intrusive. It is an excellent sign of respect for the other person's schedule.
+            </p>
+        </section>
+
+    </main>
+</body>
+</html>
